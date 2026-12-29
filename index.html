@@ -4,26 +4,86 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Project A.P.E</title>
-<meta name="description" content="Gory multiplayer monkey horror for Meta Quest.">
-<style>:root{color-scheme:dark}body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;padding:16px;background:#120808;color:#f6e9e2;font:18px/1.5 system-ui,sans-serif}h1{font:400 56px/1.05 Impact,"Arial Narrow Bold",sans-serif;margin:0}a{color:inherit}</style>
+<meta name="description" content="Gory multiplayer monkey horror for Meta Quest and PC VR. Run with your arms, hide from the monster, or be the monster.">
+<meta property="og:title" content="Project A.P.E">
+<meta property="og:description" content="Gory multiplayer monkey horror for Meta Quest and PC VR.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main><h1>Project A.P.E</h1><p id="text">Opening the website...</p></main>
-<script>
-// link.txt holds the address the website has right now. "2 Put it online.bat" changes it.
-async function go() {
-  try {
-    const link = (await (await fetch('link.txt?' + Date.now(), { cache: 'no-store' })).text()).trim();
-    if (!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(link)) throw 0;
-    await fetch(link + '/icon.svg?' + Date.now(), { mode: 'no-cors', signal: AbortSignal.timeout(10000) });
-    location.replace(link);
-  } catch {
-    document.getElementById('text').textContent = 'The website is offline right now. This page keeps trying.';
-    setTimeout(go, 15000);
-  }
-}
-go();
-</script>
-<noscript><p>Turn on JavaScript to open the website.</p></noscript>
+<header class="hero">
+  <nav class="band"><b>Project A.P.E</b><span><a href="#play">The game</a><a href="#maps">Maps</a><a href="#updates">Updates</a><a href="#install">Install</a></span></nav>
+  <div class="band pitch">
+    <h1>Project A.P.E</h1>
+    <p>You are a monkey with no legs, and something in the lab is hungry. Run with your arms, and do not trust every monkey you meet.</p>
+    <div class="gets"><a class="btn" href="https://github.com/lazycatss14/monkey-horror-updates/releases/latest/download/MonkeyHorror.apk">Download for Quest</a><a class="btn second" href="https://github.com/lazycatss14/monkey-horror-pc/releases/latest/download/MonkeyHorror-PC.zip">Download for PC VR</a></div><p class="small">Free. Quest version <span data-now="quest">15, 85 MB</span>. PC VR version <span data-now="pc">15, 111 MB</span></p>
+  </div>
+</header>
+
+<aside class="warn band"><p><b>Very gory. Not for kids.</b> Blood, bodies torn apart, loud jump scares and flashing red light, which can be dangerous for people with epilepsy. You can turn the flashing off on the in-game computer under Screen.</p></aside>
+
+<main>
+<section id="play" class="modes">
+  <h2 class="band">Five ways to play</h2>
+  <article class="red"><img src="img/monster.jpg" alt="A three-headed monster crawling through a tiled lab" loading="lazy"><div><h3>Be the Monster</h3><p>One player hunts, the rest try to stay alive. Grab them, throw them, or rip them apart.</p></div></article>
+  <article class="mint"><img src="img/hide.jpg" alt="A monster and a goose in the green lab" loading="lazy"><div><h3>Hide and Seek</h3><p>The screen turns red, the music starts, and the static gets worse when the seeker is close.</p></div></article>
+  <article class="yellow"><img src="img/backrooms.jpg" alt="Monkeys in party hats around a cake in yellow rooms" loading="lazy"><div><h3>The Backrooms</h3><p>Find the exit. You are not alone in there.</p></div></article>
+  <article class="pink"><img src="img/sky.jpg" alt="A giant goose on a floating island in a pink sky" loading="lazy"><div><h3>Sky Islands</h3><p>No monsters. Grab a goose and fly.</p></div></article>
+  <article class="steel"><img src="img/sandbox.jpg" alt="The sandbox: a huge room with blocks and platforms to climb on" loading="lazy"><div><h3>Sandbox</h3><p>Build, blow things up, spawn monsters, and throw limp monkeys around with your friends.</p></div></article>
+</section>
+
+<section id="maps" class="band maps">
+  <h2>Twelve maps to die in</h2>
+  <p>Before every round of Be the Monster, you vote for the next one. The Backrooms have their own levels to escape from.</p>
+  <ul>
+    <li><img src="img/map-lab.jpg" alt="" width="480" height="320" loading="lazy"><b>The lab</b></li>
+    <li><img src="img/map-backrooms.jpg" alt="" width="480" height="320" loading="lazy"><b>Backrooms</b></li>
+    <li><img src="img/map-garage.jpg" alt="" width="480" height="320" loading="lazy"><b>Garage</b></li>
+    <li><img src="img/map-pipes.jpg" alt="" width="480" height="320" loading="lazy"><b>Pipes</b></li>
+    <li><img src="img/map-office.jpg" alt="" width="480" height="320" loading="lazy"><b>Office</b></li>
+    <li><img src="img/map-hotel.jpg" alt="" width="480" height="320" loading="lazy"><b>Hotel</b></li>
+    <li><img src="img/map-hospital.jpg" alt="" width="480" height="320" loading="lazy"><b>Hospital</b></li>
+    <li><img src="img/map-slaughter.jpg" alt="" width="480" height="320" loading="lazy"><b>Slaughterhouse</b></li>
+    <li><img src="img/map-nursery.jpg" alt="" width="480" height="320" loading="lazy"><b>Nursery</b></li>
+    <li><img src="img/map-corn.jpg" alt="" width="480" height="320" loading="lazy"><b>Cornfield</b></li>
+    <li><img src="img/map-school.jpg" alt="" width="480" height="320" loading="lazy"><b>School</b></li>
+    <li><img src="img/map-carnival.jpg" alt="" width="480" height="320" loading="lazy"><b>Carnival</b></li>
+  </ul>
+</section>
+
+<section class="band pick">
+  <div><h2>Pick your monster</h2><ul class="big"><li>Stalker</li><li>Spikes</li><li>Shapeshifter</li><li>Chainsaw</li><li>Hound</li><li>Howler</li><li>Widow</li></ul></div>
+  <div><h2>Or pick a survivor</h2><dl><dt>Gunslinger</dt><dd>One shot to make the monster let go</dd><dt>Determined</dt><dd>Keeps going after losing an arm</dd><dt>Brute</dt><dd>Punches back</dd><dt>Runner</dt><dd>Faster than everybody else</dd><dt>Trapper</dt><dd>Leaves bear traps behind</dd><dt>Ghost</dt><dd>Disappears for a moment</dd><dt>Bomber</dt><dd>Throws flashbangs</dd></dl>
+  <p>Up to 8 players online, in the public room or a private one with a code. Computer players join in, so you can play alone too.</p></div>
+</section>
+
+<section id="updates" class="band updates">
+  <h2>Updates</h2>
+  <div><ol class="log"><li><div class="ver">15</div><div><h3>NEW MONSTERS, ARENA, FISTS</h3><p>All monsters look new and have powers you do with your body: cover your eyes, smash the floor, pull the cord of the saw. New arena in the sandbox: play as a monster or a survivor from the plaques. Living monkeys you can fight. Punch with a closed fist. Cleaner items and signs. The bird place is gone, and nobody is told who the monster is any more.</p><time datetime="2026-12-29T05:07:27Z">December 29, 2026</time></div></li><li><div class="ver">13</div><div><h3>SANDBOX MONSTERS + CLEANER</h3><p>Become the monster in the sandbox, spawn as many monkeys as you like and everybody sees them, monsters do not slide any more, cleaner walls and floors.</p><time datetime="2026-12-28T03:10:12Z">December 27, 2026</time></div></li><li><div class="ver">12</div><div><h3>SANDBOX, NEW MAPS, CLASSES AND MONSTERS</h3><p>Sandbox, 4 new classes, 3 new monsters, 12 maps, joystick walking, better voice chat.</p><time datetime="2026-12-27T07:15:32Z">December 27, 2026</time></div></li><li><div class="ver">11</div><div><h3>MORE GORE + 7 NEW LEVELS</h3><time datetime="2026-12-27T02:39:59Z">December 26, 2026</time></div></li><li><div class="ver">10</div><div><h3>RUN FOR YOUR LIFE + GADGETS</h3><time datetime="2026-12-27T00:09:16Z">December 26, 2026</time></div></li></ol><details><summary>Older updates</summary><ol class="log"><li><div class="ver">9</div><div><h3>VOICE CHAT + TALKING FACE</h3><time datetime="2026-12-26T20:56:08Z">December 26, 2026</time></div></li><li><div class="ver">8</div><div><h3>MONSTER RUNS FREE + RANKS</h3><time datetime="2026-12-26T20:52:30Z">December 26, 2026</time></div></li><li><div class="ver">7</div><div><h3>NEW MOD MENU + NO RECOIL</h3><time datetime="2026-12-26T07:05:09Z">December 26, 2026</time></div></li><li><div class="ver">6</div><div><h3>NEW LOBBY + 2 NEW CLASSES</h3><time datetime="2026-12-26T05:51:15Z">December 26, 2026</time></div></li><li><div class="ver">5</div><div><h3>RIP THEM APART + MORE GORE</h3><p>:)</p><time datetime="2026-12-26T04:29:58Z">December 25, 2026</time></div></li><li><div class="ver">4</div><div><h3>RIP THEM APART + MORE GORE</h3><time datetime="2026-12-25T06:19:18Z">December 25, 2026</time></div></li><li><div class="ver">3</div><div><h3>Backrooms + flying goose</h3><time datetime="2026-12-25T04:24:41Z">December 24, 2026</time></div></li></ol></details></div>
+</section>
+
+<section id="install" class="band install">
+  <h2>How to install</h2>
+  <h3 class="on">On a Quest</h3>
+  <ol>
+    <li><h3>Turn on developer mode</h3><p>In the Meta Horizon phone app, open your headset's settings and switch on developer mode. Meta may ask you to verify your account first.</p></li>
+    <li><h3>Download the game on a computer</h3><p>Use the download button on this page. You get one .apk file.</p></li>
+    <li><h3>Put it on your Quest</h3><p>Plug in the headset, allow USB debugging inside it, and install the .apk with the SideQuest desktop app.</p></li>
+    <li><h3>Start it</h3><p>Open your app library and look under Unknown Sources. The app is called Monkey Horror there. From then on it updates itself.</p></li>
+  </ol>
+  <h3 class="on">On a PC with SteamVR</h3>
+  <ol>
+    <li><h3>Download and unpack</h3><p>You get one .zip file. Unpack the whole folder, and do not start the game from inside the zip.</p></li>
+    <li><h3>Start SteamVR</h3><p>Turn on your headset first. Quest with a Link cable, Index, Vive, Windows Mixed Reality and Reverb G2 controllers are supported.</p></li>
+    <li><h3>Open MonkeyHorror.exe</h3><p>Windows may say it does not know the game, because the game is not signed.</p></li>
+    <li><h3>What you need</h3><p>A GTX 1060 or RX 580, or anything better. The game picks the graphics for your PC by itself.</p></li>
+  </ol>
+  <div class="gets"><a class="btn" href="https://github.com/lazycatss14/monkey-horror-updates/releases/latest/download/MonkeyHorror.apk">Download for Quest</a><a class="btn second" href="https://github.com/lazycatss14/monkey-horror-pc/releases/latest/download/MonkeyHorror-PC.zip">Download for PC VR</a></div><p class="small">Free. Quest version <span data-now="quest">15, 85 MB</span>. PC VR version <span data-now="pc">15, 111 MB</span></p>
+</section>
+</main>
+
+<footer class="band"><b>Project A.P.E</b><p>A fan-made game in early access, so expect bugs. Not made by or connected to Meta or Gorilla Tag.</p><p></p></footer>
+<script src="site.js"></script>
 </body>
 </html>
