@@ -8,34 +8,57 @@
 <meta property="og:title" content="Project A.P.E">
 <meta property="og:description" content="Gory multiplayer monkey horror for Meta Quest and PC VR.">
 <link rel="icon" href="icon.svg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600&display=swap">
+<meta name="theme-color" content="#0e0707">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <nav class="band"><b>Project A.P.E</b><span><a href="#play">The game</a><a href="#maps">Maps</a><a href="#updates">Updates</a><a href="#install">Install</a></span></nav>
-  <div class="band pitch">
+<nav><a class="logo" href="#top"><img src="icon.svg" alt="" width="30" height="30">Project A.P.E</a><span><a href="#play">Play</a><a href="#maps">Maps</a><a href="#updates">Updates</a></span><a class="btn" href="#install">Install</a></nav>
+
+<header class="hero" id="top">
+  <div class="band">
     <h1>Project A.P.E</h1>
-    <p>You are a monkey with no legs, and something in the lab is hungry. Run with your arms, and do not trust every monkey you meet.</p>
-    <div class="gets"><a class="btn" href="https://github.com/lazycatss14/monkey-horror-updates/releases/latest/download/MonkeyHorror.apk">Download for Quest</a><a class="btn second" href="https://github.com/lazycatss14/monkey-horror-pc/releases/latest/download/MonkeyHorror-PC.zip">Download for PC VR</a></div><p class="small">Free. Quest version <span data-now="quest">15, 85 MB</span>. PC VR version <span data-now="pc">15, 111 MB</span></p>
+    <div class="pitch">
+      <p>You are a monkey with no legs, and something in the lab is hungry. Run with your arms, and do not trust every monkey you meet.</p>
+      <div><div class="gets"><a class="btn" href="https://github.com/lazycatss14/monkey-horror-updates/releases/latest/download/MonkeyHorror.apk">Download for Quest</a><a class="btn second" href="https://github.com/lazycatss14/monkey-horror-pc/releases/latest/download/MonkeyHorror-PC.zip">Download for PC VR</a></div><p class="small">Free. Quest version <span data-now="quest">15, 85 MB</span>. PC VR version <span data-now="pc">15, 111 MB</span></p></div>
+    </div>
   </div>
 </header>
 
-<aside class="warn band"><p><b>Very gory. Not for kids.</b> Blood, bodies torn apart, loud jump scares and flashing red light, which can be dangerous for people with epilepsy. You can turn the flashing off on the in-game computer under Screen.</p></aside>
-
 <main>
-<section id="play" class="modes">
-  <h2 class="band">Five ways to play</h2>
-  <article class="red"><img src="img/monster.jpg" alt="A three-headed monster crawling through a tiled lab" loading="lazy"><div><h3>Be the Monster</h3><p>One player hunts, the rest try to stay alive. Grab them, throw them, or rip them apart.</p></div></article>
-  <article class="mint"><img src="img/hide.jpg" alt="A monster and a goose in the green lab" loading="lazy"><div><h3>Hide and Seek</h3><p>The screen turns red, the music starts, and the static gets worse when the seeker is close.</p></div></article>
-  <article class="yellow"><img src="img/backrooms.jpg" alt="Monkeys in party hats around a cake in yellow rooms" loading="lazy"><div><h3>The Backrooms</h3><p>Find the exit. You are not alone in there.</p></div></article>
-  <article class="pink"><img src="img/sky.jpg" alt="A giant goose on a floating island in a pink sky" loading="lazy"><div><h3>Sky Islands</h3><p>No monsters. Grab a goose and fly.</p></div></article>
-  <article class="steel"><img src="img/sandbox.jpg" alt="The sandbox: a huge room with blocks and platforms to climb on" loading="lazy"><div><h3>Sandbox</h3><p>Build, blow things up, spawn monsters, and throw limp monkeys around with your friends.</p></div></article>
+<aside class="band warn"><p><b>Very gory. Not for kids.</b> Blood, bodies torn apart, loud jump scares and flashing red light, which can be dangerous for people with epilepsy. You can turn the flashing off on the in-game computer under Screen.</p></aside>
+
+<section id="play" class="band">
+  <h2>Four ways to play</h2>
+  <div class="bento">
+    <article><img src="img/monster.jpg" alt="A three-headed monster crawling through a tiled lab"><div><h3>Be the Monster</h3><p>One player hunts, the rest try to stay alive. Grab them, throw them, or rip them apart.</p></div></article>
+    <article><img src="img/hide.jpg" alt="A monster in the green lab"><div><h3>Hide and Seek</h3><p>The screen turns red, the music starts, and the static gets worse when the seeker is close.</p></div></article>
+    <article><img src="img/backrooms.jpg" alt="Monkeys in party hats around a cake in yellow rooms" loading="lazy"><div><h3>The Backrooms</h3><p>Find the exit. You are not alone in there.</p></div></article>
+    <article><img src="img/sandbox.jpg" alt="A huge room with blocks and platforms to climb on" loading="lazy"><div><h3>Sandbox</h3><p>Build, blow things up, spawn monsters, and throw limp monkeys around with your friends.</p></div></article>
+  </div>
 </section>
 
-<section id="maps" class="band maps">
-  <h2>Twelve maps to die in</h2>
-  <p>Before every round of Be the Monster, you vote for the next one. The Backrooms have their own levels to escape from.</p>
+<section class="band monsters">
+  <h2>Pick your monster</h2>
+  <ul><li>Stalker</li><li>Spikes</li><li>Shapeshifter</li><li>Chainsaw</li><li>Hound</li><li>Howler</li><li>Widow</li></ul>
+</section>
+
+<section class="band survivors">
+  <div><h2>Or try to survive</h2><p>Up to 8 players online, in the public room or a private one with a code. Computer players join in, so you can play alone too.</p></div>
+  <dl>
+    <div><dt>Gunslinger</dt><dd>One shot to make the monster let go</dd></div>
+    <div><dt>Determined</dt><dd>Keeps going after losing an arm</dd></div>
+    <div><dt>Brute</dt><dd>Punches back</dd></div>
+    <div><dt>Runner</dt><dd>Faster than everybody else</dd></div>
+    <div><dt>Trapper</dt><dd>Leaves bear traps behind</dd></div>
+    <div><dt>Ghost</dt><dd>Disappears for a moment</dd></div>
+    <div><dt>Bomber</dt><dd>Throws flashbangs</dd></div>
+  </dl>
+</section>
+
+<section id="maps" class="maps">
+  <div class="band"><h2>Twelve maps to die in</h2><p>Before every round of Be the Monster, you vote for the next one. The Backrooms have their own levels to escape from.</p></div>
   <ul>
     <li><img src="img/map-lab.jpg" alt="" width="480" height="320" loading="lazy"><b>The lab</b></li>
     <li><img src="img/map-backrooms.jpg" alt="" width="480" height="320" loading="lazy"><b>Backrooms</b></li>
@@ -52,38 +75,32 @@
   </ul>
 </section>
 
-<section class="band pick">
-  <div><h2>Pick your monster</h2><ul class="big"><li>Stalker</li><li>Spikes</li><li>Shapeshifter</li><li>Chainsaw</li><li>Hound</li><li>Howler</li><li>Widow</li></ul></div>
-  <div><h2>Or pick a survivor</h2><dl><dt>Gunslinger</dt><dd>One shot to make the monster let go</dd><dt>Determined</dt><dd>Keeps going after losing an arm</dd><dt>Brute</dt><dd>Punches back</dd><dt>Runner</dt><dd>Faster than everybody else</dd><dt>Trapper</dt><dd>Leaves bear traps behind</dd><dt>Ghost</dt><dd>Disappears for a moment</dd><dt>Bomber</dt><dd>Throws flashbangs</dd></dl>
-  <p>Up to 8 players online, in the public room or a private one with a code. Computer players join in, so you can play alone too.</p></div>
-</section>
-
 <section id="updates" class="band updates">
   <h2>Updates</h2>
   <div><ol class="log"><li><div class="ver">15</div><div><h3>NEW MONSTERS, ARENA, FISTS</h3><p>All monsters look new and have powers you do with your body: cover your eyes, smash the floor, pull the cord of the saw. New arena in the sandbox: play as a monster or a survivor from the plaques. Living monkeys you can fight. Punch with a closed fist. Cleaner items and signs. The bird place is gone, and nobody is told who the monster is any more.</p><time datetime="2026-12-29T05:07:27Z">December 29, 2026</time></div></li><li><div class="ver">13</div><div><h3>SANDBOX MONSTERS + CLEANER</h3><p>Become the monster in the sandbox, spawn as many monkeys as you like and everybody sees them, monsters do not slide any more, cleaner walls and floors.</p><time datetime="2026-12-28T03:10:12Z">December 27, 2026</time></div></li><li><div class="ver">12</div><div><h3>SANDBOX, NEW MAPS, CLASSES AND MONSTERS</h3><p>Sandbox, 4 new classes, 3 new monsters, 12 maps, joystick walking, better voice chat.</p><time datetime="2026-12-27T07:15:32Z">December 27, 2026</time></div></li><li><div class="ver">11</div><div><h3>MORE GORE + 7 NEW LEVELS</h3><time datetime="2026-12-27T02:39:59Z">December 26, 2026</time></div></li><li><div class="ver">10</div><div><h3>RUN FOR YOUR LIFE + GADGETS</h3><time datetime="2026-12-27T00:09:16Z">December 26, 2026</time></div></li></ol><details><summary>Older updates</summary><ol class="log"><li><div class="ver">9</div><div><h3>VOICE CHAT + TALKING FACE</h3><time datetime="2026-12-26T20:56:08Z">December 26, 2026</time></div></li><li><div class="ver">8</div><div><h3>MONSTER RUNS FREE + RANKS</h3><time datetime="2026-12-26T20:52:30Z">December 26, 2026</time></div></li><li><div class="ver">7</div><div><h3>NEW MOD MENU + NO RECOIL</h3><time datetime="2026-12-26T07:05:09Z">December 26, 2026</time></div></li><li><div class="ver">6</div><div><h3>NEW LOBBY + 2 NEW CLASSES</h3><time datetime="2026-12-26T05:51:15Z">December 26, 2026</time></div></li><li><div class="ver">5</div><div><h3>RIP THEM APART + MORE GORE</h3><p>:)</p><time datetime="2026-12-26T04:29:58Z">December 25, 2026</time></div></li><li><div class="ver">4</div><div><h3>RIP THEM APART + MORE GORE</h3><time datetime="2026-12-25T06:19:18Z">December 25, 2026</time></div></li><li><div class="ver">3</div><div><h3>Backrooms + flying goose</h3><time datetime="2026-12-25T04:24:41Z">December 24, 2026</time></div></li></ol></details></div>
 </section>
 
 <section id="install" class="band install">
-  <h2>How to install</h2>
-  <h3 class="on">On a Quest</h3>
-  <ol>
-    <li><h3>Turn on developer mode</h3><p>In the Meta Horizon phone app, open your headset's settings and switch on developer mode. Meta may ask you to verify your account first.</p></li>
-    <li><h3>Download the game on a computer</h3><p>Use the download button on this page. You get one .apk file.</p></li>
-    <li><h3>Put it on your Quest</h3><p>Plug in the headset, allow USB debugging inside it, and install the .apk with the SideQuest desktop app.</p></li>
-    <li><h3>Start it</h3><p>Open your app library and look under Unknown Sources. The app is called Monkey Horror there. From then on it updates itself.</p></li>
-  </ol>
-  <h3 class="on">On a PC with SteamVR</h3>
-  <ol>
-    <li><h3>Download and unpack</h3><p>You get one .zip file. Unpack the whole folder, and do not start the game from inside the zip.</p></li>
-    <li><h3>Start SteamVR</h3><p>Turn on your headset first. Quest with a Link cable, Index, Vive, Windows Mixed Reality and Reverb G2 controllers are supported.</p></li>
-    <li><h3>Open MonkeyHorror.exe</h3><p>Windows may say it does not know the game, because the game is not signed.</p></li>
-    <li><h3>What you need</h3><p>A GTX 1060 or RX 580, or anything better. The game picks the graphics for your PC by itself.</p></li>
-  </ol>
+  <h2>Get the game</h2>
   <div class="gets"><a class="btn" href="https://github.com/lazycatss14/monkey-horror-updates/releases/latest/download/MonkeyHorror.apk">Download for Quest</a><a class="btn second" href="https://github.com/lazycatss14/monkey-horror-pc/releases/latest/download/MonkeyHorror-PC.zip">Download for PC VR</a></div><p class="small">Free. Quest version <span data-now="quest">15, 85 MB</span>. PC VR version <span data-now="pc">15, 111 MB</span></p>
+  <div class="ways">
+    <div><h3>On a Quest</h3><ol>
+      <li><b>Turn on developer mode</b><p>In the Meta Horizon phone app, open your headset's settings and switch on developer mode. Meta may ask you to verify your account first.</p></li>
+      <li><b>Download the game on a computer</b><p>Use the download button on this page. You get one .apk file.</p></li>
+      <li><b>Put it on your Quest</b><p>Plug in the headset, allow USB debugging inside it, and install the .apk with the SideQuest desktop app.</p></li>
+      <li><b>Start it</b><p>Open your app library and look under Unknown Sources. The app is called Monkey Horror there. From then on it updates itself.</p></li>
+    </ol></div>
+    <div><h3>On a PC with SteamVR</h3><ol>
+      <li><b>Check your PC</b><p>You need a GTX 1060 or RX 580, or anything better. The game picks the graphics for your PC by itself.</p></li>
+      <li><b>Download and unpack</b><p>You get one .zip file. Unpack the whole folder, and do not start the game from inside the zip.</p></li>
+      <li><b>Start SteamVR</b><p>Turn on your headset first. Quest with a Link cable, Index, Vive, Windows Mixed Reality and Reverb G2 controllers are supported.</p></li>
+      <li><b>Open MonkeyHorror.exe</b><p>Windows may say it does not know the game, because the game is not signed.</p></li>
+    </ol></div>
+  </div>
 </section>
 </main>
 
-<footer class="band"><b>Project A.P.E</b><p>A fan-made game in early access, so expect bugs. Not made by or connected to Meta or Gorilla Tag.</p><p></p></footer>
+<footer class="band"><b>Project A.P.E</b><p>A fan-made game in early access, so expect bugs. Not made by or connected to Meta or Gorilla Tag.</p></footer>
 <script src="site.js"></script>
 </body>
 </html>
