@@ -54,24 +54,32 @@ h1{font-size:clamp(50px,10.4vw,178px);font-weight:900;font-stretch:125%;line-hei
 .bento article:nth-child(1) p{font-size:19px}
 
 .monsters{background:var(--red)}
-.monsters ul{display:flex;flex-wrap:wrap;gap:0 .32em;margin-top:clamp(20px,3vw,40px);font-size:clamp(42px,9.2vw,150px);font-weight:900;font-stretch:112%;letter-spacing:-.05em;line-height:.98;color:#190506}
-.monsters li{transition:color .15s}
-.monsters li:hover{color:#fff}
+.monsters ul{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:clamp(24px,3.4vw,48px)}
+.monsters li{border-radius:16px;aspect-ratio:3/4.6}
+.monsters button{padding:60px 14px 14px;font-size:clamp(17px,1.45vw,22px)}
+
+/* Everything you can click: the button covers the whole card */
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-align:left;cursor:pointer;letter-spacing:inherit}
+.monsters li,.maps li{position:relative;overflow:hidden;background:var(--card)}
+.monsters img,.maps img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .3s}
+.monsters li:hover img,.maps li:hover img{transform:scale(1.07);filter:brightness(1.25)}
+.monsters button,.maps button{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;font-weight:750;font-stretch:110%;line-height:1.1;background:linear-gradient(0deg,#0e0707e6,#0e070700 45%)}
+.bento button::after,.survivors button::after{content:"";position:absolute;inset:0}
+.monsters button:focus-visible,.maps button:focus-visible{outline-offset:-4px}
 
 .survivors{display:grid;grid-template-columns:2fr 3fr;gap:clamp(28px,5vw,80px)}
-.survivors p{margin-top:22px;font-size:18px;color:var(--soft)}
-dl{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;align-content:start}
-dl div{padding:18px 0;border-top:1px solid var(--line)}
-dt{font-size:23px;font-weight:800;font-stretch:112%;letter-spacing:-.02em}
-dd{color:var(--soft)}
-
+.survivors>div>p{margin-top:22px;font-size:18px;color:var(--soft)}
+.survivors ul{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+.survivors li{position:relative;display:flex;align-items:center;gap:16px;padding:10px;background:var(--card);border-radius:18px;transition:background .2s}
+.survivors li:hover{background:#2c1717}
+.survivors li img{width:84px;height:84px;flex:none;object-fit:cover;border-radius:12px}
+.survivors li button{font-size:21px;font-weight:800;font-stretch:112%;letter-spacing:-.02em}
+.survivors li p{color:var(--soft);font-size:16px;line-height:1.35}
 .maps .band{padding-bottom:clamp(24px,3vw,44px);padding-top:0}
 .maps p{margin-top:18px;color:var(--soft);font-size:18px}
 .maps ul{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
-.maps li{position:relative;overflow:hidden;background:var(--card)}
-.maps img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .3s}
-.maps li:hover img{transform:scale(1.07);filter:brightness(1.25)}
-.maps b{position:absolute;inset:auto 0 0;padding:44px 16px 12px;font-size:clamp(16px,1.6vw,22px);font-weight:750;font-stretch:110%;background:linear-gradient(0deg,#0e0707e6,#0e070700)}
+.maps li{aspect-ratio:3/2}
+.maps button{padding:44px 16px 14px;font-size:clamp(16px,1.6vw,22px)}
 
 .updates{display:grid;grid-template-columns:2fr 3fr;gap:clamp(24px,5vw,80px)}
 .log li{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:24px 0;border-top:1px solid var(--line)}
@@ -94,6 +102,28 @@ summary{cursor:pointer;padding:18px 0;font-weight:700;border-top:1px solid var(-
 .ways b{font-size:18px}
 .ways p{color:var(--soft);font-size:16px}
 
+.detail{width:min(1120px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--ink);overflow:hidden}
+.detail[open]{display:grid;grid-template-columns:3fr 2fr;height:min(680px,calc(100dvh - 24px));animation:rise .3s cubic-bezier(.2,.7,.2,1)}
+.detail::backdrop{background:#050202d9}
+@keyframes rise{from{transform:translateY(24px)}}
+body:has(.detail[open]){overflow:hidden}
+.detail>img{width:100%;height:100%;object-fit:cover;background:#000}
+.detail>img[src*="/m-"]{object-position:30%}
+.detail>img[src*=chainsaw]{object-position:0}
+.words{display:flex;flex-direction:column;overflow:auto;padding:32px 32px 24px}
+.detail h2{padding-right:44px;font-size:clamp(30px,3.2vw,44px);overflow-wrap:anywhere}
+.about{margin-top:16px;font-size:18px}
+.detail dl{margin:22px 0}
+.detail dl div{padding:13px 0;border-top:1px solid var(--line)}
+.detail dt{font-weight:750}
+.detail dd{color:var(--soft);font-size:16px}
+.turn{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto}
+.turn button,.close{min-height:48px;border-radius:99px;background:#ffffff1a;font-weight:700;transition:background .2s}
+.turn button{padding:0 24px}
+.turn button:hover,.close:hover{background:var(--red)}
+.count{color:var(--soft);font-size:15px}
+.close{position:absolute;z-index:1;top:14px;right:14px;width:48px;text-align:center;background:#170c0cd9}
+
 footer{padding-block:36px!important;color:var(--soft);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}
 footer b{color:var(--ink);font-stretch:115%}
 
@@ -102,6 +132,10 @@ footer b{color:var(--ink);font-stretch:115%}
   .bento article:nth-child(1){grid-area:auto/span 2;min-height:420px}
   .pitch,.survivors,.updates,.ways{grid-template-columns:1fr}
   .maps ul{grid-template-columns:repeat(3,1fr)}
+  .monsters ul{grid-template-columns:repeat(4,1fr)}
+  .detail[open]{grid-template-columns:1fr;height:fit-content;align-content:start;overflow:auto}
+  .detail>img{height:auto;aspect-ratio:16/10}
+  .words{overflow:visible;padding:22px 20px 18px}
 }
 @media(max-width:560px){
   nav span{display:none}
@@ -112,7 +146,9 @@ footer b{color:var(--ink);font-stretch:115%}
   .bento{grid-template-columns:1fr}
   .bento article,.bento article:nth-child(1),.bento article:nth-child(2){grid-area:auto;min-height:320px}
   .maps ul{grid-template-columns:1fr 1fr}
-  dl{gap:0 20px}
+  .survivors ul{grid-template-columns:1fr}
+  .monsters ul{grid-template-columns:1fr 1fr}
+  .monsters li:first-child{grid-column:span 2;aspect-ratio:4/3}
   .log li{grid-template-columns:46px 1fr;gap:12px}
   .ver{font-size:30px}
   .gets .btn{flex:1 1 100%;justify-content:center}
