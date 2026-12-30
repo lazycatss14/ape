@@ -19,6 +19,15 @@ const details = {
       ['Build', 'Crates, planks, ramps and balls. Pull the trigger to freeze something in the air.'],
       ['Break', 'Bombs, dummies, living monkeys, and up to 3 monsters at once.'],
       ['Arena', 'Press a plaque to play as any monster or survivor, then go in and fight.']]],
+    ['PvP', 'pvp', 'Everybody votes for who fights and where. Then you have 3 minutes.', [
+      ['Who fights', 'Survivors, monsters, or monsters against survivors in teams.'],
+      ['Where', 'Five own maps: the meat plant, the rooftops, the temple, the bath house and the hedge maze.'],
+      ['Fists', 'Wherever you punch, it opens. Reach in and pull something out. A punched monster cannot grab for a second.'],
+      ['Alone?', 'You fight the computer.']]],
+    ['The Mines', 'mines', 'This is where the hearts come from. Dig what grows in the walls and bring it back alive.', [
+      ['Dig', 'Hold grip for your pick and swing it. The best things are at the bottom.'],
+      ['Gear', 'Sell your bag, then buy a better pick, bag, lamp, armor and lift, and go deeper.'],
+      ['Watch out', 'From the second floor on, something lives down there. If it gets you, your bag is gone.']]],
   ],
   monsters: [
     ['Stalker', 'm-stalker', 'It holds on with both hands and pulls until something comes off.', [['Power', 'Cover your eyes, and you melt away. Nobody sees you for 5 seconds, unless you grab somebody.'], ['Price', 'Free']]],
